@@ -29,3 +29,4 @@ sources: []
 - 2026-12-22 | 산출물 | 캠페인 발표 슬라이드 확정, 비공개 아티팩트로 생성 (https://claude.ai/artifact/QBJwqHFHxYxX5gckLwBA7G)
 - 2026-12-22 | 설정 | diagram-design 스킬을 프로젝트 범위로 설치(.claude/skills/diagram-design)
 - 2026-12-22 | 산출물 | 캠페인 발표 PPT 저장(outputs/deck/랩시카 미국 런칭 캠페인 발표.pptx, 8장, 페이드 애니메이션)
+- 2026-12-22 | 산출물 | outputs/visuals/미국 출시 준비 업무 흐름도.html 작성(처음 계획과 라벨 수정 지연 반영 일정 비교, 2026-04-27 자료 기준, 처음 계획의 일부 날짜는 역산값)
